@@ -52,6 +52,11 @@ A full-featured **E-Commerce Web Application** built with **Laravel**, inspired 
 * **Queue System:** Laravel Queue (for sending emails)
 * **Mail Service:** SMTP (Gmail / Mailtrap)
   
-Above Project only for eduction perpose 
+⚠️ Disclaimer
+
+This project is developed only for educational and learning purposes.
+It is created to practice Laravel E-Commerce development concepts such as authentication, admin panel, cart system, payment integration, email system, and order management.
+
+This project is not intended for commercial use.
 ---
 
